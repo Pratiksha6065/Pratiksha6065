@@ -1,5 +1,5 @@
 # 💫 About Me:
- 👋 Hi, I'm Pratiksha Teli!<br><br>🎓 Computer Engineering Student | Aspiring Data Analyst<br><br>- 🔭 Currently Working On:AI/ML and Data Analytics projects.<br>- 🤝 Looking to Collaborate On:Python, AI/ML, and open-source projects.<br>- 🆘 Looking for Help With:Machine Learning and real-world development.<br>- 🌱 Currently Learning:Python, SQL, Power BI, and Data Science.<br>- 💬 Ask Me About: Python, Java, MySQL, and Power BI.<br>- ⚡ Fun Fact:I love learning new things and turning ideas into reality!<br><br>📫 Let's Connect!<br>💌 Have an idea or an interesting opportunity? Feel free to reach out!<br><br>**Email:telip3363@gmail.com<br><br>✨ Learning | Building | Growing
+ 👋 Hi, I'm Pratiksha Teli!<br><br>🎓 Computer Engineering Student | Aspiring Data Analyst<br><br>- 🔭 Currently Working On:AI/ML and Data Analytics projects.<br>- 🤝 Looking to Collaborate On:Python, AI/ML, and open-source projects.<br>- 🆘 Looking for Help With:Machine Learning and real-world development.<br>- 🌱 Currently Learning:Python, SQL, Power BI, and Data Science.<br>- 💬 Ask Me About: Python, Java, MySQL, and Power BI.<br>- ⚡ Fun Fact:I love learning new things and turning ideas into reality!<br><br>📫 Let's Connect!<br>💌 Have an idea or an interesting opportunity? Feel free to reach out!<br>br>**Email:telip3363@gmail.com<br><br>✨ Learning | Building | Growing
 
 
 ## 🌐 Socials:
